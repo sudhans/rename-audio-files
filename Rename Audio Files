@@ -1,0 +1,11 @@
+
+
+#!/bin/bash
+# Pass Nautilus environment variables to the actual script
+export NAUTILUS_SCRIPT_SELECTED_FILE_PATHS
+export NAUTILUS_SCRIPT_CURRENT_URI
+
+
+
+
+exec bash "$HOME/.local/bin//rename.sh"
