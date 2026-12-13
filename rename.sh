@@ -92,7 +92,7 @@ while IFS= read -r -d '' FILE; do
     NAME="${BASENAME%.*}"
 
     # Remove leading numbers, spaces and special characters
-    NEW_NAME=$(printf '%s' "$NAME" | sed -E 's/^(@tamildts|[[:space:][:punct:][:digit:]]+)+//')
+    NEW_NAME=$(printf '%s' "$NAME" | sed -E 's/^(@dts|[[:space:][:punct:][:digit:]]+)+//')
 
     # Capitalize first letter
     NEW_NAME="${NEW_NAME^}"
